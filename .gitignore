@@ -1,0 +1,18 @@
+# Built artifacts
+build/
+dist/
+
+# Logs and environment
+*.log
+.env
+
+# Python leftovers
+__pycache__/
+*.pyc
+
+# OS editors
+.DS_Store
+.idea/
+
+# Repository guidance
+AGENTS.md
