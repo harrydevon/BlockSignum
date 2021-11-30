@@ -20,3 +20,8 @@ The repo mimics a real-world notebook: every sprint updates the docs, an example
 1. Install the project into a Python virtualenv.
 2. Run the CLI with an alias like `bin/blocksignum --wallet 0xCafe`.
 3. Inspect the generated digest and decide what to explore next.
+
+## Workflow & Digest
+- Keep a running log in `docs/workflow.md` so entries match the research narrative.
+- Use `scripts/render_digest.py` to stitch together captures when preparing sprint notes.
+- Save the CLI output to `docs/notes.md` when a signature story warrants deeper context.
