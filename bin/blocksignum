@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+"""Installer-friendly entrypoint for BlockSignum."""
+
+from blocksignum.main import main_cli
+
+
+if __name__ == "__main__":
+    main_cli()
