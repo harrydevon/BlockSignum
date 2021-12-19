@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse
 
 from .collector import BlockCollector
-from .config import DEFAULT_LIMIT, DEFAULT_WALLET
+from .config import DEFAULT_DATA_PATH, DEFAULT_LIMIT, DEFAULT_WALLET
 from .formatter import format_section_digest
 
 
@@ -28,9 +28,14 @@ def main_cli() -> None:
         action="store_true",
         help="Print the raw signature batch as JSON for inspection.",
     )
+    parser.add_argument(
+        "--data",
+        default=DEFAULT_DATA_PATH,
+        help="Path to the sample signature JSON.",
+    )
 
     args = parser.parse_args()
-    collector = BlockCollector(data_path="data/fake_blocks.json")
+    collector = BlockCollector(data_path=args.data)
     bundle = collector.fetch_signatures(wallet=args.wallet, limit=args.limit)
 
     digest = []
