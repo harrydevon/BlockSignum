@@ -37,4 +37,5 @@ class BlockCollector:
         matches = [batch for batch in self._cache if wallet_key in batch.wallet.lower()]
         if not matches:
             matches = self._cache[:]
+        matches.sort(key=lambda batch: batch.block_height, reverse=True)
         return matches[:limit]
